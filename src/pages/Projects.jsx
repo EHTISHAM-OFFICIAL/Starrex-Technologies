@@ -1,4 +1,5 @@
 import "../styles/Projects.css";
+import { Link } from "react-router-dom";
 
 const projects = [
   {
@@ -38,23 +39,35 @@ function Projects() {
   return (
     <main className="projects-page">
       <div className="projects-hero">
-        <span className="section-label">OUR WORK</span>
+        <div className="hero-badge">
+          <span className="status-dot" />
+          OUR WORK
+        </div>
         <h1>
-          Ideas Into
+          Turning
+          <span> Dreams </span>
           <br />
-          <span>Reality.</span>
+          Into
+          <span> Reality.</span>
         </h1>
         <p>
-          A collection of digital experiences, creative solutions, and
+          A collection of digital experiences, creative solutions and
           technology-driven projects built by Starrex Technologies.
         </p>
       </div>
 
+      <div className="projects-cta-buttons">
+        <Link to="/contact" className="projects-cta-primary">
+          Wanna build your own website?
+          <span aria-hidden="true">↗</span>
+        </Link>
+      </div>
+
       <div className="projects-container">
         <div className="projects-section-heading">
-          <span className="section-label">SELECTED WORK</span>
+          <span className="section-label">WEBSITES</span>
           <h2>
-            Featured Projects<span>.</span>
+            Projects we have built<span>.</span>
           </h2>
         </div>
 
@@ -104,12 +117,16 @@ function Projects() {
                     aria-label={`Visit ${project.title} (opens in a new tab)`}
                   >
                     <span>EXPLORE PROJECT</span>
-                    <span className="project-arrow" aria-hidden="true">↗</span>
+                    <span className="project-arrow" aria-hidden="true">
+                      ↗
+                    </span>
                   </a>
                 ) : (
                   <div className="project-bottom">
                     <span>PROJECT DETAILS COMING SOON</span>
-                    <span className="project-arrow" aria-hidden="true">↗</span>
+                    <span className="project-arrow" aria-hidden="true">
+                      ↗
+                    </span>
                   </div>
                 )}
               </div>
